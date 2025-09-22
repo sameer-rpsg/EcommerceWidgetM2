@@ -9,7 +9,7 @@ const EcomWidgetProductGrid = () => {
       <div
         className={`${styles.EcomWidgetGridWrapper} ${styles.EcomWidgetProductGridWrapper}`}
       >
-        <EcomWidgetCard imgSrc="/220908-gucci-x-gq-mo3-0041-v3-1.webp" />
+        <EcomWidgetCard imgSrc="https://www.manifestmagazine.in/_next/image?url=https%3A%2F%2Fcdn.manifestmagazine.in%2Feditor-images%2F2025-07-02T08%253A27%253A31.439Z-SnapInsta.to_510951914_18537520771024953_5817023380256538755_n.jpg&w=3840&q=75" />
         <div className={styles.EcomPrdGrid}>
           <div className={styles.EcomPrdGridImgCntr}>
             <Image
